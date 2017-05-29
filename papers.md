@@ -20,3 +20,9 @@
  * Phase-Functioned Neural Networks for Character Control
    - http://theorangeduck.com/
    - https://github.com/Brimborough/deep-motion-analysis
+
+
+### object detection
+ * YOLO9000: Better, Faster, Stronger 
+   - https://arxiv.org/abs/1612.08242
+   - https://pjreddie.com/darknet/yolo/
