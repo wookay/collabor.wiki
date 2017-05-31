@@ -8,6 +8,7 @@
  * Learning to Detect Human-Object Interactions
     - https://arxiv.org/pdf/1702.05448.pdf
     - http://blog.csdn.net/joshua_1988/article/details/58673862
+    - https://github.com/ywchao/hico_benchmark
 
  * Convolutional Pose Machines
     - https://arxiv.org/abs/1602.00134
@@ -21,6 +22,9 @@
    - http://theorangeduck.com/
    - https://github.com/Brimborough/deep-motion-analysis
 
+ * Synthesizing Training Images for Boosting Human 3D Pose Estimation
+   - https://arxiv.org/abs/1604.02703
+   - https://github.com/chen1474147/Deep3DPose
 
 ### object detection
  * YOLO9000: Better, Faster, Stronger 
