@@ -36,3 +36,7 @@
  * YOLO9000: Better, Faster, Stronger 
    - https://arxiv.org/abs/1612.08242
    - https://pjreddie.com/darknet/yolo/
+
+### trajectory
+ * Duo-VIO: Fast, Light-weight, Stereo Inertial Odometry
+   - https://ait.ethz.ch/projects/2016/duo-vio/downloads/vio.pdf
