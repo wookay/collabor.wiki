@@ -26,6 +26,12 @@
    - https://arxiv.org/abs/1604.02703
    - https://github.com/chen1474147/Deep3DPose
 
+ * PoseNet: A Convolutional Network for Real-Time 6-DOF Camera Relocalization
+   - https://arxiv.org/abs/1505.07427
+
+ * Flowing ConvNets for Human Pose Estimation in Videos
+   - https://www.robots.ox.ac.uk/~vgg/publications/2015/Pfister15a/pfister15a.pdf
+
 ### object detection
  * YOLO9000: Better, Faster, Stronger 
    - https://arxiv.org/abs/1612.08242
