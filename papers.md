@@ -29,6 +29,9 @@
  * PoseNet: A Convolutional Network for Real-Time 6-DOF Camera Relocalization
    - https://arxiv.org/abs/1505.07427
 
+ * Deep representation learning for human motion prediction and classification
+   - https://arxiv.org/abs/1702.07486
+
  * Flowing ConvNets for Human Pose Estimation in Videos
    - https://www.robots.ox.ac.uk/~vgg/publications/2015/Pfister15a/pfister15a.pdf
 
